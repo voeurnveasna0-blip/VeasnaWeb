@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watch Movie - KH Movie</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background: #0e0e0e;
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+        header{
+            background:#ff7900;
+            padding:18px;
+            text-align:center;
+            font-size:30px;
+            font-weight:bold;
+            position: sticky;
+            top:0;
+            z-index:1000;
+        }
+        nav{
+            background:#181818;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:15px 30px;
+            font-size:18px;
+            position:sticky;
+            top:65px;
+            z-index:999;
+            flex-wrap:wrap;
+        }
+        .menu-links{
+            display:flex;
+            gap:30px;
+            flex-wrap: wrap;
+        }
+        nav a{
+            color:white;
+            text-decoration:none;
+            transition:0.3s;
+        }
+        nav a:hover{
+            color:#ff7900;
+        }
+        .rightSide{
+            display:flex;
+            align-items:center;
+            gap:12px;
+            flex-wrap: wrap;
+        }
+        .profilePic{
+            width:40px;
+            height:40px;
+            border-radius:50%;
+            border:2px solid #ff7900;
+            object-fit:cover;
+            cursor:pointer;
+        }
+        .loginBtn{
+            background:#ff7900;
+            padding:10px 14px;
+            border-radius:10px;
+            text-decoration:none;
+            color:white;
+            font-weight:bold;
+            transition:0.3s;
+        }
+        .loginBtn:hover{
+            background:#ff5500;
+            transform:scale(1.05);
+        }
+        .container{
+            width:90%;
+            margin: auto;
+            margin-top: 20px;
+        }
+        .videoBox{
+            width: 100%;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        iframe{
+            width:100%;
+            height:480px;
+            border:none;
+            border-radius:10px;
+        }
+        h2{
+            margin-top: 15px;
+            font-size:26px;
+            color:#ff7900;
+        }
+        .movie-details{
+            margin-top: 10px;
+            line-height:1.6;
+            font-size:18px;
+        }
+        .download-buttons{
+            margin-top: 15px;
+        }
+        .download-buttons a{
+            display:inline-block;
+            padding:10px 15px;
+            background:#ff7900;
+            border-radius:10px;
+            color:white;
+            text-decoration:none;
+            margin-right:10px;
+            margin-top:5px;
+            font-size:16px;
+        }
+        .download-buttons a:hover{
+            background:white;
+            color:black;
+        }
+        .recommended{
+            margin-top:30px;
+            font-size:24px;
+            color:#ff7900;
+        }
+        .movies{
+            display:grid;
+            grid-template-columns:repeat(auto-fit, minmax(160px, 1fr));
+            gap:15px;
+            margin-top:15px;
+        }
+        .movie{
+            background:#181818;
+            padding:10px;
+            border-radius:10px;
+            transition:0.3s;
+            text-align:center;
+        }
+        .movie img{
+            width:100%;
+            border-radius:10px;
+        }
+        .movie:hover{
+            transform:scale(1.05);
+            background:#2b2b2b;
+        }
+        footer{
+            text-align:center;
+            padding:15px;
+            background:#ff7900;
+            margin-top:25px;
+        }
+        @media(max-width:600px){
+            iframe{
+                height:250px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>KH Movie</header>
+
+<!-- MENU BAR -->
+<nav>
+    <div class="menu-links">
+        <a href="1.html">ទំព័រដើម</a>
+        <a href="10.html">ពេញនិយម</a>
+        <a href="3.html">ប្រភេទ</a>
+        <a href="4.html">ទំនាក់ទំនង</a>
+    </div>
+
+    <div class="rightSide">
+        <img src="pro.jpg" class="profilePic" alt="profile">
+        <a href="login.html" class="loginBtn">Login</a>
+    </div>
+</nav>
+
+<div class="container">
+
+    <!-- VIDEO PLAYER -->
+    <div class="videoBox">
+        <!-- Replace VIDEOID with your YouTube video ID -->
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/n2TvvodQsQM?si=dM_4CoC61SNYqoqw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+    <h2>ដែនដីដាយណូស័រ</h2>
+
+    <div class="movie-details">
+        <p><b>Type:</b> Action | Adventure | Sci-Fi</p>
+        <p><b>Duration:</b> 2h 14m</p>
+        <p><b>Description:</b> This movie is about ...</p>
+        <p><b>Year:</b> 2025</p>
+        <p><b>Rating:</b> ⭐⭐⭐⭐☆ 4.5</p>
+    </div>
+
+    <div class="download-buttons">
+        <a href="1.html">ទំព័រដើម</a>
+        <a href="10.html">ពេញនិយម</a>
+        <a href="3.html">ប្រភេទ</a>
+        <a href="4.html">ទំនាក់ទំនង</a>
+    </div>
+
+    <div class="recommended">🔥 Recommended For You</div>
+
+    <div class="movies">
+        <div class="movie">
+            <img src="2.jpg">
+            <p>Movie Name 1</p>
+        </div>
+        <div class="movie">
+            <img src="5.jpg">
+            <p>Movie Name 2</p>
+        </div>
+        <div class="movie">
+            <img src="6.jpg">
+            <p>Movie Name 3</p>
+        </div>
+        <div class="movie">
+            <img src="7.jpg">
+            <p>Movie Name 4</p>
+        </div>
+    </div>
+
+</div>
+
+<footer>© 2025 KH Movie</footer>
+
+</body>
+</html>

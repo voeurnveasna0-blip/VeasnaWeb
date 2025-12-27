@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Detail - KH Movie</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #0e0e0e;
+            color:white;
+        }
+
+        header{
+            background: #ff7900;
+            padding: 20px;
+            text-align: center;
+            font-size: 35px;
+            font-weight: bold;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav{
+            background:#181818;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:15px 40px;
+            font-size:18px;
+            position: sticky;
+            top: 70px;
+            z-index: 999;
+        }
+
+        .menu-links{
+            display:flex;
+            gap:40px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:#ff7900;
+        }
+
+        .rightSide{
+            display:flex;
+            align-items:center;
+            gap:15px;
+        }
+
+        .loginBtn{
+            background:#ff7900;
+            padding:10px 15px;
+            border-radius:10px;
+            text-decoration:none;
+            color:white;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        .loginBtn:hover{
+            background:#ff5500;
+            transform:scale(1.05);
+        }
+
+        .profilePic{
+            width:40px;
+            height:40px;
+            border-radius:50%;
+            object-fit:cover;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        .profilePic:hover{
+            transform:scale(1.1);
+        }
+
+        .banner{
+            width:100%;
+            display:flex;
+            justify-content:center;
+            margin-top: 10px;
+            position:relative;
+        }
+
+        .banner img{
+            width:350px;
+        }
+
+        .bannerText{
+            position:absolute;
+            top:50%;
+            transform:translateY(-50%);
+            font-size:35px;
+            font-weight:bold;
+            color:white;
+        }
+
+        .movie-detail{
+            max-width:900px;
+            margin:30px auto;
+            display:flex;
+            flex-wrap:wrap;
+            gap:30px;
+            padding:20px;
+        }
+
+        .movie-detail img{
+            width:300px;
+            border-radius:15px;
+        }
+
+        .movie-info{
+            flex:1;
+        }
+
+        .movie-info h2{
+            font-size:35px;
+            margin-bottom:15px;
+            color:#ff7900;
+        }
+
+        .movie-info p{
+            margin-bottom:10px;
+            line-height:1.6;
+        }
+
+        .watchBtn{
+            display:inline-block;
+            margin-top:15px;
+            padding:12px 20px;
+            background:#ff7900;
+            border-radius:10px;
+            color:white;
+            font-weight:bold;
+            text-decoration:none;
+            transition:0.3s;
+        }
+
+        .watchBtn:hover{
+            background:#ff5500;
+            transform:scale(1.05);
+        }
+
+        .related{
+            max-width:900px;
+            margin:30px auto;
+        }
+
+        .related h3{
+            font-size:28px;
+            margin-bottom:15px;
+            color:#ff7900;
+        }
+
+        .related-movies{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+            gap:20px;
+        }
+
+        .related-movies .movie{
+            background:#222;
+            padding:15px;
+            border-radius:10px;
+            text-align:center;
+            transition:0.3s;
+        }
+
+        .related-movies .movie:hover{
+            transform:scale(1.05);
+            background:#333;
+        }
+
+        .related-movies img{
+            width:100%;
+            border-radius:10px;
+        }
+
+        footer{
+            text-align:center;
+            padding:20px;
+            background:#ff7900;
+            margin-top:20px;
+            font-size:18px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>KH Movie</header>
+
+    <!-- MENU -->
+    <nav>
+        <div class="menu-links">
+            <a href="1.html">ទំព័រដើម</a>
+            <a href="10.html">ពេញនិយម</a>
+            <a href="3.html">ប្រភេទ</a>
+            <a href="4.html">ទំនាក់ទំនង</a>
+        </div>
+
+        <div class="rightSide">
+            <img src="pro.jpg" alt="Profile" class="profilePic">
+            <a href="#" class="loginBtn">Login</a>
+        </div>
+    </nav>
+
+    <div class="cc"></div>
+
+    <!-- BANNER -->
+    <div class="banner">
+        <img src="https://static.vecteezy.com/system/resources/previews/019/817/596/original/retro-lightbox-billboard-vintage-frame-sign-board-png.png">
+        <div class="bannerText">មើលខ្លួនឯងទៅ!</div>
+    </div>
+
+    <!-- MOVIE DETAIL -->
+    <div class="movie-detail">
+        <img src="13.jpg" alt="Movie Poster">
+        <div class="movie-info">
+            <h2>Viral Movie 1</h2>
+            <p><strong>Genre:</strong> Action, Adventure</p>
+            <p><strong>Release Date:</strong> 2025-11-01</p>
+            <p><strong>Duration:</strong> 2h 15min</p>
+            <p><strong>Rating:</strong> ⭐ 8.5/10</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent euismod, justo sit amet fermentum volutpat, nisi elit pharetra urna, non pretium neque nisl id eros. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae;</p>
+            <a href="27.html" class="watchBtn">▶ Watch Now</a>
+        </div>
+    </div>
+
+    <!-- RELATED MOVIES -->
+    <div class="related">
+        <h3>Related Movies</h3>
+        <div class="related-movies">
+            <div class="movie">
+                <img src="4.jpg" alt="Movie 2">
+                <h4>Viral Movie 2</h4>
+            </div>
+            <div class="movie">
+                <img src="5.jpg" alt="Movie 3">
+                <h4>Viral Movie 3</h4>
+            </div>
+            <div class="movie">
+                <img src="7.jpg" alt="Movie 4">
+                <h4>Viral Movie 4</h4>
+            </div>
+            <div class="movie">
+                <img src="8.jpg" alt="Movie 5">
+                <h4>Movie Title 5</h4>
+            </div>
+        </div>
+    </div>
+
+    <footer>© 2025 Movie Website</footer>
+
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Movie Categories - KH Movie</title>
+
+<style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{
+        font-family: Arial, sans-serif;
+        background:#0e0e0e;
+        color:white;
+    }
+
+    header{
+        background:#ff7900;
+        padding:20px;
+        text-align:center;
+        font-size:35px;
+        font-weight:bold;
+        position:sticky;top:0;z-index:1000;
+    }
+
+    nav{
+        background:#181818;
+        display:flex;justify-content:space-between;align-items:center;
+        padding:15px 40px;
+        font-size:18px;
+        position:sticky;top:75px;z-index:999;
+    }
+
+    .menu-links{display:flex;gap:40px;}
+
+    nav a{
+        color:white;text-decoration:none;transition:0.3s;
+    }
+    nav a:hover{color:#ff7900;}
+
+    .rightSide{display:flex;align-items:center;gap:15px;}
+
+    .loginBtn{
+        background:#ff7900;padding:10px 15px;border-radius:10px;
+        text-decoration:none;color:white;font-weight:bold;
+        transition:0.3s;
+    }
+    .loginBtn:hover{background:#ff5500;transform:scale(1.05);}
+
+    .profilePic{
+        width:40px;height:40px;border-radius:50%;object-fit:cover;
+        cursor:pointer;transition:0.3s;
+    }
+    .profilePic:hover{transform:scale(1.1);}
+
+    .banner{
+        width:100%;display:flex;justify-content:center;margin-top:15px;
+        position:relative;
+    }
+    .banner img{width:380px;filter:drop-shadow(0 0 10px #ff7900);}
+    .bannerText{
+        position:absolute;top:50%;transform:translateY(-50%);
+        font-size:35px;font-weight:bold;color:#ff7900;text-shadow:0 0 10px black;
+    }
+
+    .title{
+        font-size:30px;font-weight:bold;color:#ff7900;
+        margin:30px 15px 10px;
+    }
+
+    .category{margin-bottom:30px;}
+
+    .movies{
+        display:grid;gap:20px;
+        grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+        padding:0 20px;
+    }
+
+    .movie{
+        background:#222;padding:15px;border-radius:10px;text-align:center;
+        transition:.3s;border:1px solid transparent;
+    }
+    .movie:hover{
+        transform:scale(1.05);
+        background:#333;border-color:#ff7900;
+    }
+    .movie img{width:100%;border-radius:10px;}
+
+    .movie h3{margin-top:10px;font-size:16px;}
+
+    footer{
+        text-align:center;padding:20px;background:#ff7900;
+        margin-top:30px;font-size:18px;font-weight:bold;
+    }
+</style>
+</head>
+<body>
+
+<header>KH Movie</header>
+
+<nav>
+    <div class="menu-links">
+        <a href="1.html">ទំព័រដើម</a>
+        <a href="22.html">ពេញនិយម</a>
+        <a href="3.html">ប្រភេទ</a>
+        <a href="4.html">ទំនាក់ទំនង</a>
+    </div>
+
+    <div class="rightSide">
+        <img src="pro.jpg" class="profilePic">
+        <a href="2.html" class="loginBtn">Login</a>
+    </div>
+</nav>
+
+<!-- BANNER -->
+<div class="banner">
+    <img src="https://static.vecteezy.com/system/resources/previews/019/817/596/original/retro-lightbox-billboard-vintage-frame-sign-board-png.png">
+    <div class="bannerText">មើលខ្លួនឯងទៅ!</div>
+</div>
+
+<!-- CATEGORY 1 -->
+<div class="category">
+    <h2 class="title">រឿងវៃគ្នា</h2>
+    <div class="movies">
+
+        <a href="5.html" class="movie">
+            <img src="2.jpg"><h3>កំពូលមេទ័ពកំចាត់បិសាច</h3>
+        </a>
+
+        <a href="22.html" class="movie">
+            <img src="17.jpg"><h3>កំពូលក្បាច់គុណការ៉ាត់តេ</h3>
+        </a>
+
+    </div>
+</div>
+
+<!-- CATEGORY 2 -->
+<div class="category">
+    <h2 class="title">រឿងកំប្លែង</h2>
+    <div class="movies">
+
+        <div class="movie">
+            <img src="7.jpg"><h3>អ្នកស៊ើបអង្កេតវ័យក្មេង</h3>
+        </div>
+
+        <div class="movie">
+            <img src="14.jpg"><h3>ព្រះនាងព្រិលស</h3>
+        </div>
+
+    </div>
+</div>
+
+<!-- CATEGORY 3 -->
+<div class="category">
+    <h2 class="title">រឿងខ្មោច</h2>
+    <div class="movies">
+
+        <div class="movie">
+            <img src="4.jpg"><h3>ខ្ញុំឈ្មោះវិនស្ដេ​ ២</h3>
+        </div>
+
+        <div class="movie">
+            <img src="10.jpg"><h3>ខ្ញុំឈ្មោះវិនស្ដេ​ ៤</h3>
+        </div>
+
+    </div>
+</div>
+
+<!-- CATEGORY 4 -->
+<div class="category">
+    <h2 class="title">រឿងស្នេហា</h2>
+    <div class="movies">
+
+        <div class="movie">
+            <img src="14.jpg"><h3>ព្រះនាងព្រិលស</h3>
+        </div>
+
+        <div class="movie">
+            <img src="9.jpg"><h3>ព្រះនាងតុក្កតាឆ្លងមកភពមនុស្ស ២</h3>
+        </div>
+
+    </div>
+</div>
+
+<!-- CATEGORY 5 -->
+<div class="category">
+    <h2 class="title">រឿងវិទ្យាសាស្ត្រ</h2>
+    <div class="movies">
+
+        <div class="movie">
+            <img src="11.jpg"><h3>វង្វេងក្នុងទីអាវកាស ៦</h3>
+        </div>
+
+        <div class="movie">
+            <img src="13.jpg"><h3>កំពូលអ្នកប្រណាំង ៣</h3>
+        </div>
+
+    </div>
+</div>
+
+<footer>© 2025 Movie Website</footer>
+
+</body>
+</html>

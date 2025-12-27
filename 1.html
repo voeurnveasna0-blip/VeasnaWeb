@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KH Movie</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #0e0e0e;
+            color: white;
+        }
+
+        header{
+            background: #ff7900;
+            padding: 20px;
+            text-align: center;
+            font-size: 35px;
+            font-weight: bold;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav{
+            background:#181818;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:15px 40px;
+            font-size:18px;
+            position: sticky;
+            top: 70px;
+            z-index: 999;
+            flex-wrap: wrap;
+        }
+
+        .menu-links{
+            display:flex;
+            gap:40px;
+            flex-wrap: wrap;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:#ff7900;
+        }
+
+        .searchBox{
+            display:flex;
+            align-items:center;
+            gap:10px;
+            flex-wrap: wrap;
+        }
+
+        .searchBox select{
+            padding:10px;
+            border-radius:10px;
+            border:none;
+            outline:none;
+            background:#222;
+            color:white;
+            cursor:pointer;
+        }
+
+        .searchBox button{
+            padding:10px 15px;
+            background:#ff7900;
+            border:none;
+            border-radius:10px;
+            color:white;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        .searchBox button:hover{
+            background:#ff5500;
+            transform:scale(1.05);
+        }
+
+        .rightSide{
+            display:flex;
+            align-items:center;
+            gap:15px;
+            flex-wrap: wrap;
+        }
+
+        .loginBtn{
+            background:#ff7900;
+            padding:10px 15px;
+            border-radius:10px;
+            text-decoration:none;
+            color:white;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        .loginBtn:hover{
+            background:#ff5500;
+            transform:scale(1.05);
+        }
+
+        .profilePic{
+            width:40px;
+            height:40px;
+            border-radius:50%;
+            object-fit:cover;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        .profilePic:hover{
+            transform:scale(1.1);
+        }
+
+        .banner{
+            width:100%;
+            display:flex;
+            justify-content:center;
+            margin-top: 10px;
+            position:relative;
+        }
+
+        .banner img{
+            width:350px;
+        }
+
+        .bannerText{
+            position:absolute;
+            top:50%;
+            transform:translateY(-50%);
+            font-size:35px;
+            font-weight:bold;
+            color:white;
+        }
+
+        .title{
+            font-size:30px;
+            font-weight:bold;
+            margin:30px 0 10px 20px;
+            color:#ff7900;
+        }
+
+        .movies{
+            display:grid;
+            grid-template-columns:repeat(auto-fit, minmax(200px, 1fr));
+            gap:20px;
+            padding:20px;
+        }
+
+        .movie{
+            background:#222;
+            padding:15px;
+            border-radius:10px;
+            text-align:center;
+            transition:0.3s;
+        }
+
+        .movie:hover{
+            transform:scale(1.05);
+            background:#333;
+        }
+
+        .movie img{
+            width:100%;
+            border-radius:10px;
+        }
+
+        .movie a{
+            text-decoration:none;
+            color:white;
+        }
+
+        .movie a:hover{
+            color:#ff7900;
+        }
+
+        .cc{
+            width:100%;
+            height:10px;
+            border-radius:10px;
+            background-color:gray;
+            opacity:0.3;
+        }
+
+        footer{
+            text-align:center;
+            padding:20px;
+            background:#ff7900;
+            margin-top:20px;
+            font-size:18px;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="gg">
+       
+    </div>
+
+    <header>KH Movie</header>
+
+    <nav>
+        <div class="menu-links">
+            <a href="1.html">ទំព័រដើម</a>
+            <a href="22.html">ពេញនិយម</a>
+            <a href="3.html">ប្រភេទ</a>
+            <a href="4.html">ទំនាក់ទំនង</a>
+        </div>
+
+        <div class="rightSide">
+            <div class="searchBox">
+                <select id="movieSelect">
+                    <option value="">Select Movie...</option>
+                    <option value="5.html">Viral Movie 1</option>
+                    <option value="6.html">Viral Movie 2</option>
+                    <option value="7.html">Viral Movie 3</option>
+                    <option value="8.html">Viral Movie 4</option>
+                    <option value="9.html">Movie Title 1</option>
+                    <option value="10.html">Movie Title 2</option>
+                    <option value="11.html">Movie Title 3</option>
+                    <option value="12.html">Movie Title 4</option>
+                    <option value="13.html">Movie Title 5</option>
+                    <option value="14.html">Movie Title 6</option>
+                </select>
+                <button onclick="searchMovie()">Search</button>
+            </div>
+            
+
+            <img src="pro.jpg" alt="Profile" class="profilePic">
+            <a href="2.html" class="loginBtn">Login</a>
+        </div>
+    </nav>
+
+    <div class="cc"></div>
+
+    <div class="banner">
+        <img src="https://static.vecteezy.com/system/resources/previews/019/817/596/original/retro-lightbox-billboard-vintage-frame-sign-board-png.png">
+        <div class="bannerText">តោះមើលរឿងអត់!</div>
+    </div>
+
+    <h2 class="title">🔥 រឿងកំពុងពេញនិយម</h2>
+    <div class="movies">
+        <div class="movie">
+            <a href="5.html">
+                <img src="2.jpg" alt="Viral Movie 1">
+                <h3>កំពូលមេទ័ពកំចាត់បិសាច</h3>
+            </a>
+        </div>
+        <div class="movie">
+            <a href="6.html">
+                <img src="4.jpg" alt="Viral Movie 2">
+                <h3>ខ្ញុំឈ្មោះវិនស្ដេ​ ២</h3>
+            </a>
+        </div>
+        <div class="movie">
+            <a href="7.html">
+                <img src="5.jpg" alt="Viral Movie 3">
+                <h3>ខ្ញុំឈ្មោះវិនស្ដេ</h3>
+            </a>
+        </div>
+        <div class="movie">
+            <a href="8.html">
+                <img src="7.jpg" alt="Viral Movie 4">
+                <h3>អ្នកសើបអង្កេតវ័យក្មេង</h3>
+            </a>
+        </div>
+    </div>
+
+    <div class="cc"></div>
+
+    <h2 class="title">🎬 រឿងទាំងអស់</h2>
+    <div class="movies">
+        <div class="movie">
+            <a href="14.html">
+                <img src="8.jpg" alt="Movie Title 1">
+                <h3>ដែនដីដាយណូស័រ</h3>
+               
+            </a>
+        </div>
+        <div class="movie">
+            <a href="15.html">
+                <img src="10.jpg" alt="Movie Title 2">
+                <h3>ខ្ញុំឈ្មោះវិនស្ដេ​ ៤</h3>
+            </a>
+        </div>
+        <div class="movie">
+            <a href="16.html">
+                <img src="11.jpg" alt="Movie Title 3">
+                <h3>វង្វេងក្នុងទីអាវកាស ៦</h3>
+            </a>
+        </div>
+        <div class="movie">
+            <a href="17.html">
+                <img src="12.jpg" alt="Movie Title 4">
+                <h3>វង្វេងក្នុងទីអាវកាស ភាគ២</h3>
+            </a>
+        </div>
+    </div>
+
+    <div class="movies">
+        <div class="movie">
+            <a href="18.html">
+                <img src="13.jpg" alt="Movie Title 5">
+                <h3>កំពូលអ្នកប្រណាំង ៣</h3>
+            </a>
+        </div>
+        <div class="movie">
+            <a href="19.html">
+                <img src="14.jpg" alt="Movie Title 6">
+                <h3>ព្រះនាងព្រិលស</h3>
+            </a>
+        </div>
+        <div class="movie">
+            <a href="20.html">
+                <img src="15.jpg" alt="Movie Title 7">
+                <h3>វង្វេងក្នុងទីអាវកាស ៨</h3>
+            </a>
+        </div>
+        <div class="movie">
+            <a href="21.html">
+                <img src="17.jpg" alt="Movie Title 8">
+                <h3>កំពូលក្បាច់គុណការ៉ាត់តេ</h3>
+            </a>
+        </div>
+    </div>
+
+    <footer>© 2025 Movie Website</footer>
+
+    <script>
+        function searchMovie(){
+            const select = document.getElementById("movieSelect");
+            const url = select.value;
+            if(url){
+                window.location.href = url; // redirect to movie detail page
+            } else {
+                alert("Please select a movie to search!");
+            }
+        }
+    </script>
+
+</body>
+</html>

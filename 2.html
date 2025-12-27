@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KH Movies Login</title>
+  <style>
+    * {margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+    body{display:flex;flex-direction:column;justify-content:center;align-items:center;height:100vh;background:linear-gradient(135deg,#0f0f0f,#1a1a1a,#ff7700);background-size:200%;animation:bgMove 6s infinite alternate;color:white;text-align:center;}
+    @keyframes bgMove{from{background-position:left;}to{background-position:right;}}
+    .font{background:#ff7700;border-radius:20px;padding:10px 20px;margin-bottom:20px;}
+    .kh{margin-right:10px;color:black;font-weight:700;}
+    .movie{color:white;font-weight:700;}
+    h1{font-size:40px;text-shadow:0 0 8px rgba(255,120,0,0.8);}
+    .container{width:350px;background:rgba(255,255,255,0.15);padding:30px;border-radius:15px;backdrop-filter:blur(10px);box-shadow:0 0 15px rgba(0,0,0,0.5);border:1px solid rgba(255,255,255,0.2);}
+    h2{margin-bottom:20px;font-size:28px;}
+    input{width:100%;padding:12px;margin:10px 0;border:none;border-radius:10px;background:rgba(255,255,255,0.25);color:white;font-size:16px;outline:none;}
+    button{width:100%;padding:12px;background:#ff8000;color:white;border:none;border-radius:10px;font-size:18px;cursor:pointer;transition:0.3s;}
+    button:hover{background:#ffa040;transform:scale(1.03);}
+    .links{margin-top:15px;font-size:14px;}
+    .links a{color:#ffa040;text-decoration:none;}
+    @media (max-width:400px){.container{width:90%;}}
+  </style>
+</head>
+<body>
+
+  <div class="font">
+    <h1><span class="kh">KH</span><span class="movie">Movies</span></h1>
+  </div>
+
+  <div class="container">
+    <h2>Login</h2>
+    <input type="text" placeholder="Username" />
+    <input type="password" placeholder="Password" />
+
+    <!-- Correct login navigation -->
+    <form action="1.html">
+      <button type="submit">Login</button>
+    </form>
+
+    <div class="links">
+      <p><a href="#">Forgot Password?</a></p>
+      <p><a href="#">Create an Account</a></p>
+    </div>
+  </div>
+
+</body>
+</html>

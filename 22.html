@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Viral Movies - KH Movie</title>
+
+<style>
+/* ================= GLOBAL ================= */
+*{
+    margin:0; padding:0;
+    box-sizing:border-box;
+    font-family:Poppins, sans-serif;
+}
+body{
+    background:#0e0e0e;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* ================= HEADER ================= */
+header{
+    background:#ff7900;
+    padding:20px;
+    text-align:center;
+    font-size:35px;
+    font-weight:bold;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+/* ================= MENU ================= */
+nav{
+    width:100%;
+    background:#181818;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    position:sticky;
+    top:75px;
+    z-index:999;
+}
+
+.menu-links{
+    display:flex;
+    gap:40px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    transition:.3s;
+}
+nav a:hover, nav a.active{
+    color:#ff7900;
+}
+
+/* ================= SEARCH / PROFILE ================= */
+.rightSide{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.searchBox{
+    display:flex;
+    gap:10px;
+}
+
+.searchBox input{
+    width:250px;
+    padding:10px;
+    border-radius:10px;
+    border:none;
+    outline:none;
+    font-size:15px;
+}
+.searchBox button{
+    padding:10px 14px;
+    background:#ff7900;
+    border:none;
+    border-radius:10px;
+    color:white;
+    cursor:pointer;
+    font-weight:bold;
+    transition:.3s;
+}
+.searchBox button:hover{
+    background:#ff5500;
+}
+
+.profilePic{
+    width:40px; height:40px;
+    border-radius:50%;
+    object-fit:cover;
+    cursor:pointer;
+    transition:.3s;
+}
+.profilePic:hover{ transform:scale(1.1); }
+
+/* ================= LOGIN BUTTON ================= */
+.loginBtn{
+    background:#ff7900;
+    padding:9px 15px;
+    border-radius:10px;
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    transition:.3s;
+}
+.loginBtn:hover{
+    background:#ff5500;
+    transform:scale(1.05);
+}
+
+/* ================= TITLE ================= */
+.title{
+    font-size:30px;
+    margin:30px 0 10px 20px;
+    font-weight:bold;
+    color:#ff7900;
+}
+
+/* ================= MOVIE GRID — NOW 3 PER ROW ================= */
+.movies{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);   /* FIXED 1 LINE = 3 MOVIES */
+    gap:22px;
+    padding:20px;
+}
+
+.movie{
+    background:#232323;
+    border-radius:10px;
+    padding:12px;
+    text-align:center;
+    transition:.3s;
+}
+.movie:hover{
+    transform:scale(1.05);
+    background:#333;
+}
+.movie img{
+    width:100%;
+    border-radius:10px;
+}
+
+/* LINE SEPARATION */
+.cc{
+    width:100%;
+    height:8px;
+    background:gray;
+    opacity:.30;
+    border-radius:10px;
+    margin-top:10px;
+}
+</style>
+</head>
+
+
+<body>
+
+<header>KH Movie</header>
+
+<nav>
+    <div class="menu-links">
+        <a href="1.html">ទំព័រដើម</a>
+        <a href="22.html">ពេញនិយម</a>
+        <a href="3.html">ប្រភេទ</a>
+        <a href="4.html">ទំនាក់ទំនង</a>
+    </div>
+
+    <div class="rightSide">
+        <div class="searchBox">
+            <input type="text" placeholder="Search Movie...">
+            <button>Search</button>
+        </div>
+        <img src="pro.jpg" class="profilePic">
+        <a href="2.html" class="loginBtn">Login</a>
+    </div>
+</nav>
+
+<div class="cc"></div>
+
+<h2 class="title">🔥 Viral Movies</h2>
+
+<div class="movies">
+
+    <a href="5.html"><div  class="movie"><img src="2.jpg"><h3>កំពូលមេទ័ពកំចាត់បិសាច</h3></div></a>
+    <a href="view.html"><div class="movie"><img src="4.jpg"><h3>Viral Movie 2</h3></div></a>
+    <a href="view.html"><div class="movie"><img src="5.jpg"><h3>Viral Movie 3</h3></div></a>
+
+    <a href="view.html"><div class="movie"><img src="7.jpg"><h3>Viral Movie 4</h3></div></a>
+    <a href="view.html"><div class="movie"><img src="8.jpg"><h3>Viral Movie 5</h3></div></a>
+    <a href="view.html"><div class="movie"><img src="9.jpg"><h3>Viral Movie 6</h3></div></a>
+
+</div>
+
+</body>
+</html>
